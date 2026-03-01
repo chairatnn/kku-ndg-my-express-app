@@ -1,0 +1,44 @@
+[
+  {
+    "id": "B001",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "createdAt": "2026-03-01T10:00:00.000Z",
+    "updatedAt": "2026-03-01T10:00:00.000Z"
+  },
+  {
+    "id": "B002",
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "createdAt": "2026-03-01T11:30:00.000Z",
+    "updatedAt": "2026-03-01T11:30:00.000Z"
+  },
+  {
+    "id": "B003",
+    "title": "ชื่อหนังสือที่แก้ไขใหม่",
+    "author": "ชื่อผู้แต่งใหม่",
+    "createdAt": "2026-03-01T12:00:00.000Z",
+    "updatedAt": "2026-03-01T13:33:43.080Z"
+  },
+  {
+    "id": "B004",
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "createdAt": "2026-03-01T13:15:00.000Z",
+    "updatedAt": "2026-03-01T13:15:00.000Z"
+  },
+  {
+    "id": "B005",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt & David Thomas",
+    "createdAt": "2026-03-01T14:45:00.000Z",
+    "updatedAt": "2026-03-01T14:45:00.000Z"
+  },
+  {
+    "id": "B006",
+    "title": "You Don't Know JS Yet",
+    "author": "Kyle Simpson",
+    "createdAt": "2026-03-01T13:55:24.836Z",
+    "updatedAt": "2026-03-01T13:55:24.836Z"
+  }
+]
